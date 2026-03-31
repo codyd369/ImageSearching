@@ -1,0 +1,8 @@
+PyMuPDF>=1.24.0
+Pillow>=10.0.0
+torch>=2.0.0
+open-clip-torch>=2.24.0
+faiss-cpu>=1.7.4
+gradio>=4.0.0
+numpy>=1.24.0
+tqdm>=4.65.0
